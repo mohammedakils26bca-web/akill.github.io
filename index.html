@@ -1,0 +1,274 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Road Safety Awareness Poster</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #101820;
+    color: white;
+    padding: 25px;
+}
+
+.poster {
+    max-width: 900px;
+    margin: auto;
+    background: linear-gradient(145deg, #172d3b, #07131d);
+    border: 5px solid #f5b700;
+    border-radius: 18px;
+    overflow: hidden;
+    box-shadow: 0 0 30px #000;
+}
+
+.header {
+    text-align: center;
+    padding: 35px 15px;
+    background: #e63929;
+}
+
+.header h1 {
+    font-size: 42px;
+    font-weight: 900;
+    text-transform: uppercase;
+}
+
+.header p {
+    font-size: 19px;
+    margin-top: 10px;
+    letter-spacing: 2px;
+}
+
+.hero {
+    text-align: center;
+    padding: 35px 15px;
+}
+
+.hero .emoji {
+    font-size: 100px;
+    margin-bottom: 15px;
+}
+
+.hero h2 {
+    color: #ffd43b;
+    font-size: 32px;
+    margin-bottom: 12px;
+}
+
+.hero p {
+    font-size: 19px;
+    line-height: 1.6;
+}
+
+.rules {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+    padding: 20px;
+}
+
+.rule {
+    background: #243c4a;
+    border-left: 5px solid #ffd43b;
+    padding: 20px;
+    border-radius: 10px;
+    text-align: center;
+}
+
+.rule .icon {
+    font-size: 45px;
+    margin-bottom: 10px;
+}
+
+.rule h3 {
+    color: #ffd43b;
+    margin-bottom: 8px;
+}
+
+.rule p {
+    font-size: 15px;
+    line-height: 1.5;
+}
+
+.warning {
+    background: #ffd43b;
+    color: #111;
+    padding: 25px;
+    text-align: center;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+.tips {
+    padding: 25px;
+}
+
+.tips h2 {
+    color: #ffd43b;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.tips ul {
+    list-style: none;
+    line-height: 2;
+    font-size: 17px;
+}
+
+.tips li::before {
+    content: "✔ ";
+    color: #42e695;
+    font-weight: bold;
+}
+
+.footer {
+    background: #e63929;
+    text-align: center;
+    padding: 25px;
+}
+
+.footer h2 {
+    font-size: 27px;
+}
+
+.footer p {
+    margin-top: 10px;
+    font-size: 15px;
+}
+
+.download {
+    display: block;
+    margin: 25px auto;
+    padding: 14px 30px;
+    background: #ffd43b;
+    color: #111;
+    border: none;
+    border-radius: 8px;
+    font-size: 17px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+.download:hover {
+    background: #fff;
+    transform: scale(1.05);
+}
+
+@media(max-width:600px) {
+    .header h1 {
+        font-size: 29px;
+    }
+
+    .rules {
+        grid-template-columns: 1fr;
+    }
+
+    .hero h2 {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="poster" id="poster">
+
+    <div class="header">
+        <h1>ROAD SAFETY</h1>
+        <p>AWARENESS CAMPAIGN</p>
+    </div>
+
+    <div class="hero">
+        <div class="emoji">🚦 👮 🚘</div>
+        <h2>SAFETY FIRST, ALWAYS!</h2>
+        <p>
+            Your life is precious. Follow traffic rules,
+            respect others and make every journey safe.
+        </p>
+    </div>
+
+    <div class="rules">
+
+        <div class="rule">
+            <div class="icon">🪖</div>
+            <h3>WEAR A HELMET</h3>
+            <p>Always wear a certified helmet while riding a two-wheeler.</p>
+        </div>
+
+        <div class="rule">
+            <div class="icon">🚗</div>
+            <h3>WEAR SEATBELTS</h3>
+            <p>Fasten your seatbelt before starting your journey.</p>
+        </div>
+
+        <div class="rule">
+            <div class="icon">🚦</div>
+            <h3>FOLLOW SIGNALS</h3>
+            <p>Obey red, yellow and green traffic signals.</p>
+        </div>
+
+        <div class="rule">
+            <div class="icon">📵</div>
+            <h3>NO MOBILE PHONE</h3>
+            <p>Never use your mobile phone while driving.</p>
+        </div>
+
+        <div class="rule">
+            <div class="icon">🚸</div>
+            <h3>PEDESTRIAN SAFETY</h3>
+            <p>Use zebra crossings and walk on footpaths.</p>
+        </div>
+
+        <div class="rule">
+            <div class="icon">⚠️</div>
+            <h3>CONTROL SPEED</h3>
+            <p>Maintain a safe speed and keep a safe distance.</p>
+        </div>
+
+    </div>
+
+    <div class="warning">
+        ⚠ DON'T DRINK AND DRIVE ⚠
+    </div>
+
+    <div class="tips">
+        <h2>IMPORTANT ROAD SAFETY TIPS</h2>
+        <ul>
+            <li>Follow all traffic rules and road signs.</li>
+            <li>Give way to emergency vehicles.</li>
+            <li>Never drive without a valid licence.</li>
+            <li>Check your vehicle before travelling.</li>
+            <li>Always stay alert and drive responsibly.</li>
+        </ul>
+    </div>
+
+    <div class="footer">
+        <h2>SAVE LIFE, FOLLOW TRAFFIC RULES!</h2>
+        <p>Road Safety is Everyone's Responsibility.</p>
+        <p>BE ALERT • BE SAFE • REACH HOME</p>
+    </div>
+
+</div>
+
+<button class="download" onclick="downloadPoster()">
+    Download Poster
+</button>
+
+<script>
+function downloadPoster() {
+    window.print();
+}
+</script>
+
+</body>
+</html>
